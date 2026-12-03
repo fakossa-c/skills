@@ -8,7 +8,7 @@ Six skills pour Claude. Ils aident à préparer un projet avant de demander à l
 | Brainstorming | « J'ai une idée de projet : ... » | `brainstorming.md` |
 | Brief | « Fais le brief. » | `brief.md` |
 | Planifier | « Planifie mon projet. » | `plan.md` et `suivi.md` |
-| Feu vert | « Feu vert : est-ce que tout se tient ? » | le résultat, dans `suivi.md` |
+| Récap | « Récap : est-ce que tout se tient ? » | le résultat, dans `suivi.md` |
 | Faire une tâche | « Tâche suivante. » | le résultat de la tâche, cochée dans `suivi.md` |
 
 Un dossier par projet : tous ses fichiers y vivent. Au retour sur un projet, commencez par « Où j'en suis ? ».

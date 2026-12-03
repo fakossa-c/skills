@@ -34,7 +34,7 @@ Résultat de l'étape : <ce qu'on peut montrer à la fin>
 - Prochaine tâche : 1.1 <tâche>
 - Dernière mise à jour : <date>
 
-## Feu vert
+## Récap
 Pas encore passé.
 
 ## Tâches

@@ -4,7 +4,7 @@ description: Dit où en est le projet et ce qui vient ensuite, d'après suivi.md
 ---
 # Où j'en suis
 
-Le kit suit ce chemin : Brainstorming, Brief, Planifier, Feu vert, puis Faire une tâche, une à la fois, jusqu'à la dernière.
+Le kit suit ce chemin : Brainstorming, Brief, Planifier, Récap, puis Faire une tâche, une à la fois, jusqu'à la dernière.
 
 Ce skill lit seulement : il ne modifie aucun fichier.
 
@@ -13,7 +13,7 @@ Ce skill lit seulement : il ne modifie aucun fichier.
    - les étapes finies et l'étape en cours, avec le nombre de tâches faites sur le total ;
    - la tâche en cours, ou la dernière faite, et où on s'est arrêté (dernière ligne du journal) ;
    - la prochaine tâche, avec ce qu'elle doit produire ;
-   - le résultat du Feu vert ; s'il n'est pas « prêt à démarrer », propose de lancer Feu vert avant la prochaine tâche ;
+   - le résultat du Récap ; s'il n'est pas « prêt à démarrer », propose de lancer Récap avant la prochaine tâche ;
    - les questions ouvertes, s'il y en a.
 
    Termine par le prochain geste, en une phrase (par exemple : « Pour continuer : lancez Faire une tâche. »).

@@ -1,8 +1,8 @@
 ---
-name: feu-vert
-description: Relit brief, plan et suivi avant de démarrer et conclut « prêt à démarrer » ou « à reprendre ». Déclencher sur « feu vert », « est-ce que tout se tient », « on peut démarrer ? ».
+name: recap
+description: Relit brief, plan et suivi avant de démarrer et conclut « prêt à démarrer » ou « à reprendre ». Déclencher sur « récap », « est-ce que tout se tient », « on peut démarrer ? ».
 ---
-# Feu vert
+# Récap
 
 1. Lis `brief.md`, `plan.md` et `suivi.md`. S'il en manque un, indique le skill qui le crée (Brief ou Planifier) et arrête-toi là.
 2. Vérifie, point par point :
@@ -18,7 +18,7 @@ description: Relit brief, plan et suivi avant de démarrer et conclut « prêt �
 
    Avec son accord, fais les corrections dans `brief.md`, `plan.md` et `suivi.md`, puis refais les vérifications.
 5. Mets `suivi.md` à jour :
-   - dans la section « Feu vert » : la date, la conclusion, les points bloquants s'il y en a ;
+   - dans la section « Récap » : la date, la conclusion, les points bloquants s'il y en a ;
    - dans « Questions ouvertes » : les questions que tu as découvertes, avec la tâche où les traiter ;
    - au journal, une ligne.
 6. Termine par le prochain geste : « Prochaine étape : lancez Faire une tâche. » si c'est prêt, sinon ce qu'il reste à reprendre.

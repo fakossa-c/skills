@@ -14,5 +14,5 @@ Planifier prépare le travail ; les tâches se lancent ensuite, une par une, ave
 
    Une tâche se finit en une séance de travail, et son résultat se regarde pour vérifier qu'il est bon ; une tâche plus grosse se coupe en deux. Le plan couvre ce que fait la première version du brief, et seulement cela. Le tout tient sur une page.
 3. Montre le découpage en liste courte (étapes, tâches, « Fini quand ») et demande ce qu'il faut changer. Explique en une phrase toute tâche qui n'est pas claire pour la personne. Corrige jusqu'à son accord.
-4. Écris `plan.md` et `suivi.md` sur les modèles de [modeles.md](modeles.md) : dans `suivi.md`, toutes les tâches sont à faire et le Feu vert n'est pas encore passé. Si l'un des deux existe déjà, demande avant de le remplacer : `suivi.md` garde peut-être des tâches faites.
-5. Termine par : « Prochaine étape : lancez Feu vert, pour vérifier que tout se tient avant de démarrer. »
+4. Écris `plan.md` et `suivi.md` sur les modèles de [modeles.md](modeles.md) : dans `suivi.md`, toutes les tâches sont à faire et le Récap n'est pas encore passé. Si l'un des deux existe déjà, demande avant de le remplacer : `suivi.md` garde peut-être des tâches faites.
+5. Termine par : « Prochaine étape : lancez Récap, pour vérifier que tout se tient avant de démarrer. »

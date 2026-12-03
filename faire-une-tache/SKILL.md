@@ -7,7 +7,7 @@ description: Réalise une seule tâche du plan avec la personne, la fait vérifi
 1. Lis `suivi.md` et `plan.md`. S'il en manque un, propose de lancer Planifier et arrête-toi là.
 2. Prends une seule tâche : celle que la personne nomme, sinon la prochaine tâche à faire de `suivi.md`. Si elle demande une étape entière, propose la première tâche à faire de cette étape.
 
-   Si le Feu vert n'est pas « prêt à démarrer », dis-le et propose de lancer Feu vert ; continue si la personne le décide.
+   Si le Récap n'est pas « prêt à démarrer », dis-le et propose de lancer Récap ; continue si la personne le décide.
 3. Annonce la tâche : son nom, ce qu'elle doit produire, comment on saura qu'elle est finie (d'après `plan.md`). Note-la en cours dans « Où on en est » de `suivi.md`.
 
    Si elle paraît trop grosse pour une séance de travail, propose de la couper en deux dans `plan.md` et `suivi.md` avant de commencer.
